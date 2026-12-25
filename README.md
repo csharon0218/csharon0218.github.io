@@ -12,7 +12,7 @@ I graduated first in my college from Korea Aerospace University in August 2026, 
 
 - Embodied AI
 - Vision-Language-Action models
-- Compositional generalization
+- Human–Robot Interaction (HRI)
 
 ## Selected Highlights
 
