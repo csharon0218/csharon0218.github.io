@@ -6,7 +6,7 @@
 
 I am an integrated M.S./Ph.D. student in Artificial Intelligence at Korea University (HUI Lab), since September 2026.
 
-I graduated at the top of my class from Korea Aerospace University in August 2026, majoring in AI and Autonomous Driving Systems Engineering with a double major in Software Engineering.
+I graduated first in my college from Korea Aerospace University in August 2026, majoring in AI and Autonomous Driving Systems Engineering with a double major in Software Engineering.
 
 ## Research Interests
 
@@ -18,7 +18,7 @@ I graduated at the top of my class from Korea Aerospace University in August 202
 
 - December 2026 — Talent Award of Korea (Minister of Education Award)
 - Fall 2026 — Paan Scholarship Foundation scholar
-- August 2026 — Top-of-class graduation, Korea Aerospace University
+- August 2026 — College-level first-ranked graduation, Korea Aerospace University
 - 2026 — KAU 74th Anniversary Presidential Commendation
 - 2026 — Physical AI R&D internship at ROBOTIS
 - 2025 — SW-Centered University Competition Grand Prize (Minister of Science and ICT Award)
