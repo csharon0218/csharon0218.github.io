@@ -16,7 +16,7 @@ I graduated first in my college from Korea Aerospace University in August 2026, 
 
 ## Selected Highlights
 
-- December 2026 — Talent Award of Korea (Minister of Education Award)
+- December 2026 — Talent Award of Korea (Minister of Education Award) · [Official article](https://kaunews.kau.ac.kr/pages/alumni.php?mode=read&seq=4207)
 - Fall 2026 — Paan Scholarship Foundation scholar
 - August 2026 — College-level first-ranked graduation, Korea Aerospace University
 - 2026 — KAU 74th Anniversary Presidential Commendation
